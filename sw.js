@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salas-cd-pwa-v1';
+const CACHE_NAME = 'salas-cd-pwa-v2';
 const APP_FILES = [
   './',
   './index.html',
