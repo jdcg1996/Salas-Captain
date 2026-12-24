@@ -4,6 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#10130c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Salas C+D">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icons/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icons/app-icon.svg">
   <title>Salas C·D | Gestión de equipos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,12 +31,16 @@
 .history-status.candidate{background:#1b2630;color:#9fd5ff}
 .table-sub{display:block;color:var(--muted);font-size:10px;margin-top:3px}
 @media(max-width:760px){.history-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.candidate-row{grid-template-columns:minmax(90px,1fr) repeat(3,auto);gap:8px}.reason-line{grid-template-columns:1fr}}
+
+.friendly-roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.friendly-roster h4{margin:0 0 8px;color:var(--lime)}.friendly-item{display:grid;grid-template-columns:100px minmax(0,1fr) auto;align-items:start;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.friendly-item .session-info{display:grid;gap:5px}.install-btn{white-space:nowrap}
+@media(max-width:760px){.friendly-roster{grid-template-columns:1fr}.friendly-item{grid-template-columns:1fr}.install-btn{padding:8px 10px;font-size:11px}}
 </style></head>
 <body>
   <main class="shell">
     <header class="top">
       <div class="crest">S</div><div class="brand"><h1>SALAS · GESTIÓN C/D</h1><small>Panel complementario de equipos</small></div>
       <span class="season">TEMPORADA 2026/27</span>
+      <button class="btn install-btn" id="installApp" type="button">Instalar app</button>
       <div class="team-switch" aria-label="Seleccionar equipo"><button id="teamC" class="active">Equipo C</button><button id="teamD">Equipo D</button></div>
     </header>
     <section class="hero" id="hero" data-team="C"><div class="hero-row"><div><div class="eyebrow">Club Deportivo Salas · 2026/27</div><h2 id="heroTitle">Equipo C</h2><p id="heroSub">Seguimiento deportivo y gestión de plantilla</p></div><div class="hero-badge"><i class="dot"></i><span id="heroNext">Calendario de temporada cargado</span></div></div></section>
