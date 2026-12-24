@@ -1,0 +1,1977 @@
+{
+  "season": "2026/27",
+  "source": "SALAS",
+  "roster": {
+    "C": [
+      "Rober",
+      "José Manuel F.",
+      "Jesús",
+      "Hugo",
+      "Tito",
+      "Rubén",
+      "Juan",
+      "Manuel",
+      "Vity",
+      "Javi B.",
+      "Berto",
+      "Óscar",
+      "Gilmar",
+      "Pedro Luis S.",
+      "Francisco G.",
+      "Javi S.",
+      "José Félix R.",
+      "Félix R."
+    ],
+    "D": [
+      "Fco. Jesús A.",
+      "Topi",
+      "Víctor",
+      "Aarón",
+      "Boby",
+      "José M.",
+      "Anthony",
+      "José David",
+      "Héctor",
+      "Diego",
+      "Manuel Á.",
+      "José Luis",
+      "Kitos",
+      "Javi D.",
+      "David F.",
+      "Daniel",
+      "David M.",
+      "Jesús P.",
+      "Adrián",
+      "Fco. Javier P.",
+      "Juan José"
+    ]
+  },
+  "calendar": {
+    "C": [
+      [
+        1,
+        "23–25 oct",
+        "Racket Sport K",
+        0
+      ],
+      [
+        2,
+        "30 oct – 1 nov",
+        "Monteverde J",
+        1,
+        0,
+        {
+          "d": "2026-10-30T19:00",
+          "p": "Centro Deportivo Salas"
+        }
+      ],
+      [
+        3,
+        "6–8 nov",
+        "Zink Padel H-Lábaru Padel",
+        0,
+        0,
+        {
+          "d": "2026-11-08T10:30",
+          "p": "Zink Padel · Reocín"
+        }
+      ],
+      [
+        4,
+        "13–15 nov",
+        "T3 Padel B",
+        1,
+        0,
+        {
+          "d": "2026-11-13T19:00",
+          "p": "Centro Deportivo Salas"
+        }
+      ],
+      [
+        5,
+        "20–22 nov",
+        "Nuevo San Lázaro - Pontejos B",
+        0,
+        0,
+        {
+          "d": "2026-11-21T10:00"
+        }
+      ],
+      [
+        6,
+        "27–29 nov",
+        "G6 U",
+        0,
+        0,
+        {
+          "d": "2026-11-28T17:00",
+          "p": "Raos"
+        }
+      ],
+      [
+        7,
+        "8–10 ene",
+        "Marisma Duin B",
+        1
+      ],
+      [
+        8,
+        "15–17 ene",
+        "Racket Sport K",
+        1
+      ],
+      [
+        9,
+        "22–24 ene",
+        "Monteverde J",
+        0
+      ],
+      [
+        10,
+        "29–31 ene",
+        "Zink Padel H-Lábaru Padel",
+        1
+      ],
+      [
+        11,
+        "5–7 feb",
+        "T3 Padel B",
+        0
+      ],
+      [
+        12,
+        "19–21 feb",
+        "Nuevo San Lázaro - Pontejos B",
+        1
+      ],
+      [
+        13,
+        "26–28 feb",
+        "G6 U",
+        1
+      ],
+      [
+        14,
+        "5–7 mar",
+        "Marisma Duin B",
+        0
+      ]
+    ],
+    "D": [
+      [
+        1,
+        "23–25 oct",
+        "P.A.G. Astillero Guarnizo E",
+        1
+      ],
+      [
+        2,
+        "30 oct – 1 nov",
+        "Move & Go E",
+        0,
+        0,
+        {
+          "d": "2026-10-31T15:30"
+        }
+      ],
+      [
+        3,
+        "6–8 nov",
+        "Reinosa Padel Club D",
+        1,
+        0,
+        {
+          "d": "2026-11-07T10:00",
+          "p": "Centro Deportivo Salas"
+        }
+      ],
+      [
+        4,
+        "13–15 nov",
+        "C.D.E. GED Sports",
+        1,
+        0,
+        {
+          "d": "2026-11-14T10:00",
+          "p": "Centro Deportivo Salas"
+        }
+      ],
+      [
+        5,
+        "20–22 nov",
+        "",
+        2
+      ],
+      [
+        6,
+        "27–29 nov",
+        "G6 V-Sagarta",
+        1,
+        0,
+        {
+          "d": "2026-11-28T10:00",
+          "p": "Centro Deportivo Salas"
+        }
+      ],
+      [
+        7,
+        "8–10 ene",
+        "Zink Padel J-Altamira C",
+        0
+      ],
+      [
+        8,
+        "15–17 ene",
+        "P.A.G. Astillero Guarnizo E",
+        0
+      ],
+      [
+        9,
+        "22–24 ene",
+        "Move & Go E",
+        1
+      ],
+      [
+        10,
+        "29–31 ene",
+        "Reinosa Padel Club D",
+        0
+      ],
+      [
+        11,
+        "5–7 feb",
+        "C.D.E. GED Sports",
+        0
+      ],
+      [
+        12,
+        "12–14 feb",
+        "",
+        2
+      ],
+      [
+        13,
+        "26–28 feb",
+        "G6 V-Sagarta",
+        0
+      ],
+      [
+        14,
+        "5–7 mar",
+        "Zink Padel J-Altamira C",
+        1
+      ]
+    ]
+  },
+  "matches": [
+    {
+      "team": "C",
+      "jornada": 1,
+      "date": "2026-10-23",
+      "rival": "Racket Sport K",
+      "home": false,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Rober",
+          "p2": "Manuel",
+          "sets": [
+            [
+              2,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "pts": [
+            411,
+            135
+          ],
+          "rv": [
+            [
+              "Cesar Alvarez",
+              153
+            ],
+            [
+              "Jose Antonio Saez",
+              110
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Hugo",
+          "p2": "Vity",
+          "sets": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "pts": [
+            185,
+            120
+          ],
+          "rv": [
+            [
+              "Hugo Jerez",
+              95
+            ],
+            [
+              "Manuel Segovia",
+              110
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Jesús",
+          "p2": "Juan",
+          "sets": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            178,
+            125
+          ],
+          "rv": [
+            [
+              "Pablo Joglar",
+              0
+            ],
+            [
+              "Yeray Rivas",
+              90
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Rubén",
+          "p2": "Berto",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            135,
+            75
+          ],
+          "rv": [
+            [
+              "Alejandro Alonso",
+              0
+            ],
+            [
+              "Mario Gomez",
+              70
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Tito",
+          "p2": "Javi S.",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            146,
+            0
+          ],
+          "rv": [
+            [
+              "Alejandro Fernandez",
+              0
+            ],
+            [
+              "Mario Diaz",
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "D",
+      "jornada": 1,
+      "date": "2026-10-24",
+      "rival": "P.A.G. Astillero Guarnizo E",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Topi",
+          "p2": "Javi D.",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "pts": [
+            138,
+            0
+          ],
+          "rv": [
+            [
+              "Miguel Babío",
+              0
+            ],
+            [
+              "Pablo Villegas",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Anthony",
+          "p2": "Víctor",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            0,
+            30
+          ],
+          "rv": [
+            [
+              "Bernard Ceballos",
+              0
+            ],
+            [
+              "Daniel Alonso",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Adrián",
+          "p2": "Kitos",
+          "sets": [
+            [
+              6,
+              7
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "pending": true,
+          "pts": [
+            0,
+            0
+          ],
+          "rv": [
+            [
+              "Iker Vélez",
+              0
+            ],
+            [
+              "Andrés Teja",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "José M.",
+          "p2": "Boby",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ],
+          "rv": [
+            [
+              "David Gómez",
+              0
+            ],
+            [
+              "Mario Martín",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "José David",
+          "p2": "Héctor",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ],
+          "rv": [
+            [
+              "Fernando Alonso",
+              0
+            ],
+            [
+              "Miguel Salcines",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "C",
+      "jornada": 2,
+      "date": "2026-10-30",
+      "rival": "Monteverde J",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Jesús",
+          "p2": "Juan",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            196,
+            143
+          ],
+          "rv": [
+            [
+              "Luis Sainz",
+              500
+            ],
+            [
+              "Luis Fernando San Emeterio",
+              80
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Tito",
+          "p2": "Óscar",
+          "sets": [
+            [
+              7,
+              6
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            164,
+            85
+          ],
+          "rv": [
+            [
+              "Alejandro Lazcano",
+              65
+            ],
+            [
+              "Jonatan Cayon",
+              25
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Javi B.",
+          "p2": "Vity",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            105,
+            115
+          ],
+          "rv": [
+            [
+              "Javier Igelmo",
+              15
+            ],
+            [
+              "Jose Maria Isla",
+              57
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Berto",
+          "p2": "José Félix R.",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            95,
+            0
+          ],
+          "rv": [
+            [
+              "Ignacio Matesanz",
+              55
+            ],
+            [
+              "Vicente Cobo",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Gilmar",
+          "p2": "Javi S.",
+          "sets": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            75,
+            20
+          ],
+          "rv": [
+            [
+              "Jaime Saiz",
+              0
+            ],
+            [
+              "Roberto Carlos Mugica",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "D",
+      "jornada": 2,
+      "date": "2026-10-31",
+      "rival": "Move & Go E",
+      "home": false,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "José David",
+          "p2": "Fco. Jesús A.",
+          "sets": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            20,
+            158
+          ],
+          "rv": [
+            [
+              "Gonzalo Ceballos",
+              70
+            ],
+            [
+              "Daniel Aldaco",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Anthony",
+          "p2": "Boby",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            20,
+            20
+          ],
+          "rv": [
+            [
+              "Alex Tezanos",
+              20
+            ],
+            [
+              "Alonso De Pedro",
+              20
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Adrián",
+          "p2": "Aarón",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            0,
+            35
+          ],
+          "rv": [
+            [
+              "Juan Diego Jesus Hernandez",
+              0
+            ],
+            [
+              "Diego Fernandez",
+              35
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "José M.",
+          "p2": "Diego",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            20,
+            0
+          ],
+          "rv": [
+            [
+              "Diego Gonzalez",
+              0
+            ],
+            [
+              "Alejandro Cayon",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Juan José",
+          "p2": "Jesús P.",
+          "sets": [
+            [
+              4,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ],
+          "rv": [
+            [
+              "Sergio Alvarez",
+              0
+            ],
+            [
+              "Raul Martinez",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "D",
+      "jornada": 3,
+      "date": "2026-11-07",
+      "rival": "Reinosa Padel Club D",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Fco. Jesús A.",
+          "p2": "Boby",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "pts": [
+            176,
+            40
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Adrián",
+          "p2": "Topi",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            20,
+            128
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "José M.",
+          "p2": "Aarón",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            40,
+            55
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Anthony",
+          "p2": "Manuel Á.",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pts": [
+            40,
+            0
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "José David",
+          "p2": "José Luis",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            40,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "team": "C",
+      "jornada": 3,
+      "date": "2026-11-08",
+      "rival": "Zink Padel H-Lábaru Padel",
+      "home": false,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Rubén",
+          "p2": "Jesús",
+          "sets": [
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "pts": [
+            153,
+            214
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Hugo",
+          "p2": "Manuel",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "pts": [
+            175,
+            125
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Javi B.",
+          "p2": "Vity",
+          "sets": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "pts": [
+            125,
+            135
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Tito",
+          "p2": "Félix R.",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "pts": [
+            182,
+            0
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Gilmar",
+          "p2": "Javi S.",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            95,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "team": "C",
+      "jornada": 4,
+      "date": "2026-11-13",
+      "rival": "T3 Padel B",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Tito",
+          "p2": "Juan",
+          "sets": [
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            200,
+            161
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "José Manuel F.",
+          "p2": "Vity",
+          "sets": [
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "pts": [
+            232,
+            125
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Jesús",
+          "p2": "José Félix R.",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            200,
+            20
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Rubén",
+          "p2": "Javi S.",
+          "sets": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pts": [
+            143,
+            60
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Javi B.",
+          "p2": "Félix R.",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            115,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "team": "D",
+      "jornada": 4,
+      "date": "2026-11-14",
+      "rival": "C.D.E. GED Sports",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Kitos",
+          "p2": "Topi",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "pts": [
+            0,
+            146
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Anthony",
+          "p2": "Víctor",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            60,
+            50
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "José M.",
+          "p2": "Héctor",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "pts": [
+            60,
+            20
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Juan José",
+          "p2": "Javi D.",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Daniel",
+          "p2": "David F.",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "team": "C",
+      "jornada": 5,
+      "date": "2026-11-21",
+      "rival": "Nuevo San Lázaro - Pontejos B",
+      "home": false,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Tito",
+          "p2": "Fco. Jesús A.",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "pts": [
+            218,
+            166
+          ],
+          "rv": [
+            [
+              "Sergio Ivan Dosal",
+              287
+            ],
+            [
+              "Jesus Arnaiz",
+              286
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Gilmar",
+          "p2": "Juan",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "pts": [
+            115,
+            179
+          ],
+          "rv": [
+            [
+              "Faustino Alvarez",
+              323
+            ],
+            [
+              "Diego Villa",
+              235
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Jesús",
+          "p2": "José David",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "pts": [
+            218,
+            60
+          ],
+          "rv": [
+            [
+              "Victor Manuel Lavin",
+              216
+            ],
+            [
+              "Jose Manuel Teja",
+              282
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Javi B.",
+          "p2": "Vity",
+          "sets": [
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            135,
+            115
+          ],
+          "rv": [
+            [
+              "Daniel Gonzalez",
+              183
+            ],
+            [
+              "Jose Ignacio Aja",
+              148
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Pedro Luis S.",
+          "p2": "Félix R.",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            65,
+            40
+          ],
+          "rv": [
+            [
+              "Daniel Puente",
+              125
+            ],
+            [
+              "Ruben Vega",
+              90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "C",
+      "jornada": 6,
+      "date": "2026-11-28",
+      "rival": "G6 U",
+      "home": false,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "Jesús",
+          "p2": "Juan",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "pts": [
+            234,
+            169
+          ],
+          "rv": [
+            [
+              "Jose Torre",
+              188
+            ],
+            [
+              "Martin Berzosa",
+              15
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Tito",
+          "p2": "Hugo",
+          "sets": [
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "pts": [
+            204,
+            165
+          ],
+          "rv": [
+            [
+              "Luis Javier Medina",
+              107
+            ],
+            [
+              "Miguel Olavide",
+              55
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Óscar",
+          "p2": "Vity",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            105,
+            135
+          ],
+          "rv": [
+            [
+              "Ruben Gutierrez",
+              10
+            ],
+            [
+              "Angel Bocos",
+              30
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Gilmar",
+          "p2": "Javi S.",
+          "sets": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "pts": [
+            110,
+            80
+          ],
+          "rv": [
+            [
+              "Daniel San Jose",
+              0
+            ],
+            [
+              "Antonio Jose Pazos",
+              35
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Pedro Luis S.",
+          "p2": "Félix R.",
+          "sets": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pts": [
+            85,
+            60
+          ],
+          "rv": [
+            [
+              "Mario Ardanza",
+              0
+            ],
+            [
+              "Martin Torre",
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "team": "D",
+      "jornada": 6,
+      "date": "2026-11-28",
+      "rival": "G6 V-Sagarta",
+      "home": true,
+      "pairs": [
+        {
+          "n": 1,
+          "p1": "José David",
+          "p2": "Aarón",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "pts": [
+            80,
+            75
+          ],
+          "rv": [
+            [
+              "Jose Bengoechea",
+              70
+            ],
+            [
+              "Ramon Luis Setien",
+              20
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "p1": "Anthony",
+          "p2": "Manuel Á.",
+          "sets": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "pts": [
+            80,
+            20
+          ],
+          "rv": [
+            [
+              "Jose Angel Ornella",
+              15
+            ],
+            [
+              "Fernando Pardo",
+              40
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "p1": "Juan José",
+          "p2": "David F.",
+          "sets": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "pts": [
+            20,
+            20
+          ],
+          "rv": [
+            [
+              "Alvaro Fernandez",
+              40
+            ],
+            [
+              "Alejandro Trueba",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "p1": "Diego",
+          "p2": "Héctor",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "pts": [
+            20,
+            15
+          ],
+          "rv": [
+            [
+              "David Portillo",
+              30
+            ],
+            [
+              "Arturo Alario",
+              0
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "p1": "Kitos",
+          "p2": "Fco. Javier P.",
+          "sets": [
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "pts": [
+            0,
+            0
+          ],
+          "rv": [
+            [
+              "Alberto Garcia",
+              15
+            ],
+            [
+              "Daniel Gonzalez",
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "points": {
+    "C": {
+      "Rober": 393,
+      "José Manuel F.": 218,
+      "Hugo": 155,
+      "Jesús": 250,
+      "Tito": 194,
+      "Manuel": 115,
+      "Rubén": 161,
+      "Juan": 187,
+      "Vity": 153,
+      "Javi B.": 153,
+      "Óscar": 125,
+      "Gilmar": 130,
+      "Berto": 115,
+      "Pedro Luis S.": 105,
+      "Francisco G.": 20,
+      "José Félix R.": 40,
+      "Félix R.": 80,
+      "Javi S.": 100
+    },
+    "D": {
+      "Fco. Jesús A.": 156,
+      "Topi": 136,
+      "Aarón": 95,
+      "Víctor": 70,
+      "Boby": 35,
+      "Diego": 40,
+      "José M.": 55,
+      "Manuel Á.": 40,
+      "Anthony": 100,
+      "José David": 100,
+      "José Luis": 20,
+      "Kitos": 20,
+      "Javi D.": 20,
+      "David F.": 15,
+      "Daniel": 20,
+      "David M.": 0,
+      "Jesús P.": 0,
+      "Adrián": 40,
+      "Fco. Javier P.": 20,
+      "Héctor": 35,
+      "Juan José": 15
+    }
+  },
+  "rank": {
+    "C": {
+      "cat": "6ª categoría masculina · grupo C",
+      "t": [
+        [
+          "Salas C",
+          6,
+          5,
+          1,
+          5
+        ],
+        [
+          "Nuevo San Lázaro - Pontejos B",
+          6,
+          5,
+          1,
+          5
+        ],
+        [
+          "Zink Padel H-Lábaru Padel",
+          6,
+          4,
+          2,
+          4
+        ],
+        [
+          "Racket Sport K",
+          6,
+          4,
+          2,
+          4
+        ],
+        [
+          "Marisma Duin B",
+          6,
+          3,
+          3,
+          3
+        ],
+        [
+          "Monteverde J",
+          6,
+          1,
+          5,
+          1
+        ],
+        [
+          "G6 U",
+          6,
+          1,
+          5,
+          1
+        ],
+        [
+          "T3 Padel B",
+          6,
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    "D": {
+      "cat": "7ª categoría masculina · grupo A",
+      "t": [
+        [
+          "Salas D",
+          5,
+          5,
+          0,
+          5
+        ],
+        [
+          "P.A.G. Astillero Guarnizo E",
+          5,
+          4,
+          1,
+          4
+        ],
+        [
+          "C.D.E. GED Sports",
+          5,
+          2,
+          3,
+          2
+        ],
+        [
+          "Zink Padel J-Altamira C",
+          5,
+          2,
+          3,
+          2
+        ],
+        [
+          "G6 V-Sagarta",
+          5,
+          2,
+          3,
+          2
+        ],
+        [
+          "Reinosa Padel Club D",
+          6,
+          2,
+          4,
+          2
+        ],
+        [
+          "Move & Go E",
+          5,
+          1,
+          4,
+          1
+        ]
+      ]
+    }
+  }
+}
