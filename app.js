@@ -89,3 +89,14 @@ $('#view').addEventListener('change',e=>{
   if(e.target.dataset.reason){const name=e.target.dataset.reason,record=saved.selections[state.team][state.round]||{candidates:[],chosen:[],played:[],reasons:{}};record.reasons=record.reasons||{};if(e.target.value.trim())record.reasons[name]=e.target.value.trim();else delete record.reasons[name];saved.selections[state.team][state.round]=record;persist();}
 });
 fetch('./data.json').then(r=>{if(!r.ok)throw new Error('No se pudo cargar data.json');return r.json();}).then(data=>{state.data=data;render();}).catch(error=>{$('#view').innerHTML=`<div class="empty">No se han podido cargar los datos de equipos. Comprueba que <b>data.json</b> está junto a esta página y abre la aplicación mediante un servidor web.<br><br>${esc(error.message)}</div>`;});
+
+let installPromptEvent=null;
+window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPromptEvent=event;});
+$('#installApp')?.addEventListener('click',async()=>{
+  if(installPromptEvent){installPromptEvent.prompt();const result=await installPromptEvent.userChoice;installPromptEvent=null;if(result.outcome==='accepted')toast('Aplicación instalada');return;}
+  if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone){toast('La aplicación ya está instalada');return;}
+  const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  window.alert(apple?'En Safari, pulsa Compartir y elige «Añadir a pantalla de inicio».':'Abre el menú del navegador y elige «Instalar app» o «Añadir a pantalla de inicio».');
+});
+window.addEventListener('appinstalled',()=>{installPromptEvent=null;toast('Aplicación instalada');});
+if('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
